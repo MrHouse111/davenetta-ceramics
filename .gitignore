@@ -1,0 +1,17 @@
+# Node i Next.js artefakti
+/node_modules
+/.next/
+/out/
+/build
+
+# Lokalne tajne i okruženje (nikada ne komitovati)
+.env
+.env*.local
+
+# Debug i keš fajlovi
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.vercel
+*.tsbuildinfo
+next-env.d.ts
