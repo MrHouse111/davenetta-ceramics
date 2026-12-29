@@ -1,21 +1,20 @@
-# DAVENETTA CERAMICS — Korporativni veb-sajt i izložbeni katalog (`davenetta.rs`)
+# Davenetta Ceramics - Dvojezična B2B Veb Platforma i Izložbeni Katalog
 
-Moderan, dvojezični (`SR / EN`) korporativni veb-sajt i izložbeni katalog keramike izgrađen na **Next.js 15 (App Router, React 19, TypeScript, Tailwind CSS v4)** steku.
+Produkciona dvojezična (`SR / EN`) korporativna veb aplikacija i digitalni izložbeni katalog arhitektonske keramike, izgrađena na **Next.js 15 (App Router, React 19, TypeScript, Tailwind CSS v4)** arhitekturi.
 
-## Ključne karakteristike
-- **Architectural Luxury dizajn i maksimalna mobilna optimizacija:** Prilagođeno za sve ekrane od `320px` do `4K`, sa `44×44 px` dodirnim zonama, `safe-area-inset` podrškom za iPhone/Android, `MobileQuickBar` donjom trakom u zoni palca i zaštitom od iOS auto-zuma na formama.
-- **Izložbeni katalog (30 modela u 5 kategorija):** Brzo filtriranje, tehničke specifikacije u nativnom `<dialog>` prozoru i direktan upit za ugradnju i materijal (bez e-commerce šuma).
-- **Autentične reference i stručni SEO blog:** Lokalno optimizovanih 13 stvarnih fotografija radova u WebP formatu i 11 proširenih stručnih vodiča uz `301` preusmerenja svih starih WordPress putanja.
-- **Čist sloj podataka (Faza 1 → Faza 2 CMS):** Svi podaci o firmi (`src/config/siteConfig.ts`), katalogu (`src/data/catalog.ts`), referencama (`src/data/references.ts`) i blogu (`src/data/blog.ts`) potpuno su odvojeni od UI komponenti kroz `src/lib/repositories/contentRepository.ts`.
+## Arhitektura i Tehničke Karakteristike
+- **Mobilna i vizuelna optimizacija:** Prilagođen prikaz od `320px` do `4K` rezolucija, sa `44x44 px` dodirnim zonama, `safe-area-inset` prilagođavanjem za savremene mobilne ekrane i lokalno optimizovanim WebP sredstvima.
+- **Katalog sa brzim filtriranjem (30 modela u 5 kategorija):** Trenutna klijentska pretraga, pregled tehničkih specifikacija u nativnom HTML `<dialog>` elementu i direktan B2B upit za ugradnju i materijal.
+- **SEO migracija i očuvanje indeksacije:** Stručna baza tekstova uz mapirana `301` preusmerenja nasleđenih URL putanja.
+- **Odvojen sloj podataka (Repository obrazac):** Konfiguracija (`src/config/siteConfig.ts`), katalog (`src/data/catalog.ts`), reference (`src/data/references.ts`) i članci (`src/data/blog.ts`) izolovani su od UI komponenti kroz `src/lib/repositories/contentRepository.ts`.
 
-## Lokalno pokretanje i provera
-```powershell
+## Lokalno Pokretanje
+```bash
 npm install
 npm run build
 npm run start
 ```
 
-## Besplatno postavljanje javnog linka za pregled vlasnika (Vercel)
-1. Otpremite repozitorijum na GitHub (privatni ili javni repo).
-2. Na [vercel.com](https://vercel.com) kliknite **Add New Project** → izaberite repozitorijum → **Deploy** (0 EUR).
-3. Dobijate besplatan javni link (npr. `https://davenetta-ceramics.vercel.app`) koji možete poslati vlasnicima na pregled pre prebacivanja glavnog domena `davenetta.rs`.
+## Autor
+**Dušan Balešević** (GitHub handle: `Mark House` / `@MrHouse111`)
+- Portfolio: https://dusan-balesevic.vercel.app
